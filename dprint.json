@@ -1,0 +1,51 @@
+{
+  "incremental": false,
+  "useTabs": false,
+  "indentWidth": 4,
+  "lineWidth": 140,
+  "typescript": {
+    "newLineKind": "lf",
+    "semiColons": "prefer",
+    "quoteStyle": "alwaysDouble",
+    "arrowFunction.useParentheses": "force",
+    "importDeclaration.forceSingleLine": false,
+    "importDeclaration.sortNamedImports": "maintain",
+    "importDeclaration.spaceSurroundingNamedImports": false,
+    "exportDeclaration.spaceSurroundingNamedExports": false,
+    "module.sortImportDeclarations": "maintain",
+    "spaceSurroundingProperties": false,
+    "spaceAround": false
+  },
+  "prettier": {
+    "newLineKind": "lf",
+    "indentWidth": 2,
+    "yml.tabWidth": 2,
+    "yaml.tabWidth": 2,
+    "yml.singleQuote": true,
+    "yaml.singleQuote": true,
+    "associations": [
+      "**/*.{yaml,yml}"
+    ]
+  },
+  "json": {
+    "indentWidth": 2,
+    "trailingCommas": "never"
+  },
+  "includes": [
+    "**/*.{ts,js,cjs,mjs,json,yaml,yml}"
+  ],
+  "excludes": [
+    "/.git",
+    "/node_modules",
+    "/*-lock.{json,yaml,yml}",
+    "/app",
+    "/app-dev",
+    "/dist",
+    "/output"
+  ],
+  "plugins": [
+    "https://plugins.dprint.dev/json-0.21.3.wasm",
+    "https://plugins.dprint.dev/prettier-0.70.0.json@c91d4f147eded09b51e1b2d5f8a03940a60278b9b4dc13b23e35b6173742ec08",
+    "https://plugins.dprint.dev/typescript-0.96.0.wasm"
+  ]
+}

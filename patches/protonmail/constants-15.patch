@@ -1,0 +1,40 @@
+diff --git a/packages/shared/lib/constants.ts b/packages/shared/lib/constants.ts
+index 74c966e190..b156b89f9e 100644
+--- a/packages/shared/lib/constants.ts
++++ b/packages/shared/lib/constants.ts
+@@ -83,6 +83,14 @@ export const APPS = {
+     PROTONMEET: 'proton-meet',
+ } as const;
+ 
++export const ELECTRON_MAIL_APPS = [
++    APPS.PROTONACCOUNT,
++    APPS.PROTONCALENDAR,
++    APPS.PROTONDRIVE,
++    APPS.PROTONMAIL,
++    APPS.PROTONVPN_SETTINGS,
++] as const;
++
+ interface AppConfiguration {
+     publicPath: string;
+     subdomain: string;
+@@ -99,7 +107,7 @@ interface AppConfiguration {
+ 
+ export const APPS_CONFIGURATION: { [key in APP_NAMES]: AppConfiguration } = {
+     [APPS.PROTONACCOUNT]: {
+-        publicPath: '',
++        publicPath: '/account',
+         subdomain: 'account',
+         name: 'Proton Account',
+         bareName: 'Account',
+@@ -211,8 +219,8 @@ export const APPS_CONFIGURATION: { [key in APP_NAMES]: AppConfiguration } = {
+         product: Product.Pass,
+     },
+     [APPS.PROTONVPN_SETTINGS]: {
+-        publicPath: '',
+-        subdomain: '',
++        publicPath: 'account/vpn',
++        subdomain: 'account',
+         name: VPN_APP_NAME,
+         bareName: VPN_SHORT_APP_NAME,
+         clientID: 'web-vpn-settings',
+--

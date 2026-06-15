@@ -1,0 +1,20 @@
+{
+  "root": true,
+  "bracketSpacing": false,
+  "sortImportsBy": "names",
+  "quoteMark": "double",
+  "groupRules": [
+    {},
+    "^(scripts/|src/|webpack-configs/|\\./|\\.\\./)"
+  ],
+  "wrappingStyle": {
+    "maxBindingNamesPerLine": 0,
+    "maxDefaultAndBindingNamesPerLine": 0,
+    "maxExportNamesPerLine": 0,
+    "maxNamesPerWrappedLine": 0,
+    "ignoreComments": false
+  },
+  "keepUnused": [
+    ".*"
+  ]
+}
